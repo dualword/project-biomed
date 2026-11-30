@@ -18,6 +18,7 @@ RMSD = 0.623
 <img src="ligand.webp" height="100" width="100" alt="360° Spinning Overlay of Crystal vs Redocked Carazolol" title="360° Spinning Overlay of Crystal vs Redocked Carazolol" >&nbsp;
 <img src="screenshot1.png" height="100" width="100" alt="original" title="original"/>&nbsp;
 <img src="screenshot2.png" height="100" width="100" alt="redocked" title="redocked"/>
+<img src="carazolol-dualchemx.png" height="100" width="100" alt="Carazolol in DualChemX" title="Carazolol in DualChemX"/>
 </p>
 
 ## 💻 Cross-docking of other β-blockers
