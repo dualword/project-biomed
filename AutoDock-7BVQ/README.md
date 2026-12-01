@@ -17,7 +17,7 @@ RMSD = 0.623
 <p align="center">
 <img src="ligand.webp" height="100" width="100" alt="360° Spinning Overlay of Crystal vs Redocked Carazolol" title="360° Spinning Overlay of Crystal vs Redocked Carazolol" >&nbsp;
 <img src="screenshot1.png" height="100" width="100" alt="original" title="original"/>&nbsp;
-<img src="screenshot2.png" height="100" width="100" alt="redocked" title="redocked"/>
+<img src="screenshot2.png" height="100" width="100" alt="redocked" title="redocked"/>&nbsp;
 <img src="carazolol-dualchemx.png" height="100" width="100" alt="Carazolol in DualChemX" title="Carazolol in DualChemX"/>
 </p>
 
@@ -33,3 +33,14 @@ RMSD = 0.623
 <img src="screenshot3.png" height="100" width="100" alt="β-blockers" title="β-blockers"/>
 </p>
 
+## 💻 Negative control ligands
+
+| Num| Ligand | Affinity (kcal/mol) |
+| :--- | :---: | :---: |
+|1| **Atropine** | -7.2 |
+|2| **Ici-118,551** | -8.6 |
+
+<p align="center">
+<img src="docked-atropine.png" height="100" width="100" alt="Docked Atropine" title="Docked Atropine"/>&nbsp;
+<img src="docked-ici-118,551.png" height="100" width="100" alt="Docked Ici-118,551" title="Docked Ici-118,551"/>
+</p>
