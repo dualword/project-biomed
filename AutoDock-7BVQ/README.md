@@ -44,3 +44,16 @@ RMSD = 0.623
 <img src="docked-atropine.png" height="100" width="100" alt="Docked Atropine" title="Docked Atropine"/>&nbsp;
 <img src="docked-ici-118,551.png" height="100" width="100" alt="Docked Ici-118,551" title="Docked Ici-118,551"/>
 </p>
+
+## 💻 Cross-docking of the selective β₁-blocker **landiolol**
+
+```text
+Affinity: -8.14315 (kcal/mol)
+```
+
+<p align="center">
+<img src="docked-landiolol1.png" height="100" width="100" alt="Docked Landiolol" title="Docked Landiolol"/>&nbsp;
+<img src="docked-landiolol2.png" height="100" width="100" alt="Docked Landiolol" title="Docked Landiolol"/>&nbsp;
+<img src="docked-landiolol3.png" height="100" width="100" alt="Overlay of Crystal Carazolol vs Docked Landiolol" title="Overlay of Crystal Carazolol vs Docked Landiolol"/>&nbsp;
+<img src="landiolol-dualchemx.png" height="100" width="100" alt="Landiolol in DualChemX" title="Landiolol in DualChemX"/>
+</p>
